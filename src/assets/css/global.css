@@ -1,0 +1,24 @@
+:root{
+
+    --pele: #eeac57;
+    --bege: #c48741;
+    --bege-escuro: #9a632b;
+    --bege-amadeirado: #713f16;
+    --marrom: #471b00;
+    --branco: #ffffff;
+    --preto: #000000;
+}
+
+body{
+
+    background-color: #dcdcdc;
+}
+
+.title_main{
+
+    text-align: center;
+    margin-top: .7em;
+    font-size: 3em;
+    font-weight: bold;
+    color: #281103;
+}
